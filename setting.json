@@ -1,0 +1,26 @@
+{
+  // ✅ 打字時仍會提示，但不是一打就跳完整段
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": true,
+    "strings": false
+  },
+
+  // ✅ 按 Tab 不會自動接受建議（防止誤按整段跳入）
+  "editor.acceptSuggestionOnEnter": "off",
+
+  // // ✅ 關閉 AI 類型的「整段 inline 題解」
+  // "editor.inlineSuggest.enabled": false,
+
+  // ✅ 停用 Copilot，但保留基本語法補全（若你有裝）
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "python": true
+  },
+  // ✅ 暫停 pylint
+  "python.linting.pylintEnabled": false,
+}
